@@ -1,0 +1,11 @@
+# 本机运行数据与日志（注册表备份、设置、截图、日志）
+data/
+
+# 构建与测试临时产物
+dist/
+tests/shots/
+*.lnk
+*.trace
+*.user
+*.suo
+*.tmp
