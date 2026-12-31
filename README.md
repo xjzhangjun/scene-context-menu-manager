@@ -28,7 +28,7 @@
 
 ## 下载与运行
 
-1. 直接下载仓库根目录的 [`现场右键菜单管理器.exe`](现场右键菜单管理器.exe)。
+1. 直接下载仓库根目录的 [`现场右键菜单管理器.exe`](现场右键菜单管理器.exe)，或到 [Releases v1.0.0](https://github.com/xjzhangjun/scene-context-menu-manager/releases/tag/v1.0.0) 下载发布包附件。
 2. 双击运行，在「入口设置」页点击 **安装到右键菜单**。
 3. 在文件、文件夹、桌面空白处等位置右击，点击右键菜单最底部的 **编辑菜单**。
 4. 在现场编辑窗口中查看菜单来源，按需屏蔽、恢复、编辑或添加菜单项。
@@ -54,7 +54,7 @@ build\build.cmd
 ├─ src\                              C# 源码（Core / Data / Diagnostics / Shell / UI）
 ├─ build\                            一键构建脚本（build.cmd / build.ps1）
 ├─ assets\                           应用图标与图标生成脚本
-├─ docs\                             完整设计方案与升级补充设计方案（路径已脱敏）
+├─ docs\                             升级补充设计方案（路径已脱敏；完整设计方案见 Releases 附件）
 ├─ README.md
 ├─ LICENSE
 └─ .gitignore
